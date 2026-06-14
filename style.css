@@ -1,0 +1,110 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+body{
+    margin: 30px;
+}
+.top{
+background-color: black;
+color: white;
+text-align: center;
+padding-top: 20px;
+padding-bottom: 20px;
+margin: 20px;
+border-radius: 6px;
+}
+.briyani{
+    border-color: black;
+    border: 2px;
+    border-style: solid;
+    display: inline-block;
+    border-radius: 6px;
+    height: 390;
+    width: 330;
+    text-align: center;
+}
+.briyani__desc{
+    margin-top: 5px;
+    margin-bottom: 5px;
+}
+button{
+    background-color: black;
+    color: white;
+    border-style: solid;
+    padding: 10px;
+
+}
+.chicken{
+    border-color: black;
+    border: 2px;
+    border-style: solid;
+    display: inline-block;
+    border-radius: 6px;
+    height: 390;
+    width: 330;
+    text-align: center;
+}
+.chicken__desc{
+    margin-top: 5px;
+    margin-bottom: 5px;
+}
+.burger{
+    border-color: black;
+    border: 2px;
+    border-style: solid;
+    display: inline-block;
+    border-radius: 6px;
+    height: 390;
+    width: 330;
+    text-align: center;
+}
+.burger__desc{
+    margin-top: 5px;
+    margin-bottom: 5px;
+}
+.pizza{
+    border-color: black;
+    border: 2px;
+    border-style: solid;
+    display: inline-block;
+    border-radius: 6px;
+    height: 390;
+    width: 330;
+    text-align: center;
+}
+.pizza__desc{
+    margin-top: 5px;
+    margin-bottom: 5px;
+}
+.container{
+    vertical-align: top;
+    text-align: center;
+    
+}
+.bottom{
+    background-color: black;
+    color: white;
+    height: 180px;
+    margin-top: 30px;
+    padding: 35px;
+    text-align: center;
+    border-radius: 6px;
+    
+}
+input{
+    border: solid white 3px;
+}
+.bottom__table{
+    margin: auto;
+}
+.bottom__text{
+    font-size: medium;
+    padding-top: 5px;
+}
+#button{
+    background-color: orangered;
+    color: white;
+    width: 350px;
+    
+}
